@@ -1,5 +1,7 @@
 # Clan Hub Beta API
 
+EXPERIMENTAL NOT UPTO SEC STANDARDS
+
 PHP 8+ and MySQL service for the Clan Hub Beta RuneLite plugin. Deploy it to your configured API domain.
 
 ## Setup
