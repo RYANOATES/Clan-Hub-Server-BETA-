@@ -1,0 +1,1 @@
+ALTER TABLE clan_events ADD COLUMN ready_check_started BOOLEAN NOT NULL DEFAULT FALSE;
