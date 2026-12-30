@@ -1,6 +1,6 @@
 # Clan Hub Beta API
 
-PHP 8+ and MySQL service for the Clan Hub Beta RuneLite plugin. Deploy only to `springgreen-dolphin-463860.hostingersite.com`.
+PHP 8+ and MySQL service for the Clan Hub Beta RuneLite plugin. Deploy it to your configured API domain.
 
 ## Setup
 
@@ -27,4 +27,5 @@ Migration `migration-008.sql` records party join time. When a party creator leav
 
 Migration `migration-009.sql` adds clan event permissions and party rally coordinates. Only the clan creator can grant or revoke event creation through `PUT /v1/event-permissions/{memberId}` with `{ "canCreateEvents": true }`; `GET /v1/event-permissions` returns the caller's permission and the full roster to the creator. Party creators and admins can set or clear `PUT`/`DELETE /v1/parties/{partyId}/rally`. Party members see the rally point in their active party response. The plugin adds a world map marker and a right click action for leaders to select a rally point.
 
-The API is deployed to the stated Hostinger site. The RuneLite plugin connects to it for presence, member listing, and parties.
+The RuneLite plugin connects to the configured API domain for presence, member listing, and parties.
+
